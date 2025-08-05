@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderingProcessing", "OrderingProcessing\OrderingProcessing.csproj", "{59A1CD37-D548-4B2B-A36D-8C35B4F78BE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59A1CD37-D548-4B2B-A36D-8C35B4F78BE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A1CD37-D548-4B2B-A36D-8C35B4F78BE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A1CD37-D548-4B2B-A36D-8C35B4F78BE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A1CD37-D548-4B2B-A36D-8C35B4F78BE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC04B143-173B-49FD-A9DA-A271DBFA0AF9}
+	EndGlobalSection
+EndGlobal
